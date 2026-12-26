@@ -1,11 +1,13 @@
 # gift in the bag at start (vMaNGOS pet collector)
 Place l'item "Bon-cadeau" du collector vanilla dans le sac de chaque nouveau personnage 
-```
-⚠️‼️ Testé uniquement sous serveur local vMaNGOS:
-vMaNGOS: Core revision: 6ac8a74 / 2026-12-17 05:25:03 +0200 / Win64 (little-endian) [world-daemon]
-MariaDB: MariaDB 13.1.2-MariaDB source revision 8d58226507635114bf4547ce4e10a61f3e578c00
-```
-#	_Dans mangosd.conf ajouter:_
+
+> ⚠️‼️ Testé uniquement sous serveur local vMaNGOS: 
+>
+> vMaNGOS: Core revision: 6ac8a74 / 2026-12-17 05:25:03 +0200 / Win64 (little-endian) [world-daemon] 
+>
+> MariaDB: MariaDB 13.1.2-MariaDB source revision 8d58226507635114bf4547ce4e10a61f3e578c00 
+
+###	_Dans mangosd.conf ajouter:_
 ```
 ###################################################################
 # Custom settings
@@ -19,7 +21,7 @@ MariaDB: MariaDB 13.1.2-MariaDB source revision 8d58226507635114bf4547ce4e10a61f
 Custom.CollectorsEdition = 1
 ```
 
-# _Puis exécuter ce bloc dans la base de données *mangos* via HeidiSQL:_
+### _Puis exécuter ce bloc dans la base de données *mangos* via HeidiSQL:_
 ```
 INSERT IGNORE INTO `playercreateinfo_item` (`race`, `class`, `itemid`, `amount`) VALUES
 -- Humain (1) : Guerrier(1), Paladin(2), Voleur(4), Prêtre(5), Mage(8), Démoniste(9)
@@ -39,7 +41,7 @@ INSERT IGNORE INTO `playercreateinfo_item` (`race`, `class`, `itemid`, `amount`)
 -- Mort-vivant (5) : Guerrier(1), Voleur(4), Prêtre(5), Mage(8), Démoniste(9)
 (5,1,14651,1),(5,4,14651,1),(5,5,14651,1),(5,8,14651,1),(5,9,14651,1);
 ```
-
+### Usage: 
 1. - créez un nouveau personnage comme d'habitude
 2. - vérifiez le cadeau dans le sac dès le spawn 
 3. - ...
